@@ -1,0 +1,9 @@
+h1 {
+  color: #7a4ff0;
+}
+
+img {
+  display: block;
+  max-width: 300px;
+  border-radius: 30px;
+}
